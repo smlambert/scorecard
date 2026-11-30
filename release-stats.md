@@ -17,8 +17,11 @@ Initialized empty Git repository in /home/runner/work/scorecard/scorecard/data/j
 |        x64|        linux |  11-24-2026 |               2/6 |         No |        jdk8u514-b01_adopt|
 |        arm|        linux |  11-24-2026 |               7/6 |        Yes | jdk8u514-b01-aarch32-20261119_adopt|
 |    aarch64|        linux |  11-24-2026 |               2/6 |         No |        jdk8u514-b01_adopt|
+|        x64|          mac |  11-25-2026 |               2/7 |         No |        jdk8u514-b01_adopt|
+|        x64| alpine-linux |  11-27-2026 |               7/9 |         No |        jdk8u514-b01_adopt|
+|        x64|      windows |  11-29-2026 |              2/11 |         No |        jdk8u514-b01_adopt|
 
-On-Time 3(60%)  Late: 2(40%)
+On-Time 3(37%)  Late: 5(62%)
 
 
 </details>
@@ -287,8 +290,9 @@ Initialized empty Git repository in /home/runner/work/scorecard/scorecard/data/j
 |    ppc64le|        linux |  11-23-2026 |               7/5 |        Yes |     jdk-11.0.33.1+1_adopt|
 |    aarch64|        linux |  11-23-2026 |               2/5 |         No |     jdk-11.0.33.1+1_adopt|
 |        arm|        linux |  11-24-2026 |               7/6 |        Yes |     jdk-11.0.33.1+1_adopt|
+|        x64|      windows |  11-27-2026 |               2/9 |         No |     jdk-11.0.33.1+1_adopt|
 
-On-Time 8(88%)  Late: 1(11%)
+On-Time 8(80%)  Late: 2(20%)
 
 
 </details>
@@ -1395,8 +1399,9 @@ Initialized empty Git repository in /home/runner/work/scorecard/scorecard/data/j
 |    riscv64|        linux |  11-23-2026 |               7/5 |        Yes |      jdk-27.0.1.1+4_adopt|
 |    aarch64|        linux |  11-23-2026 |               2/5 |         No |      jdk-27.0.1.1+4_adopt|
 |      ppc64|          aix |  11-24-2026 |               7/6 |        Yes |      jdk-27.0.1.1+4_adopt|
+|        x64|      windows |  11-30-2026 |              2/12 |         No |      jdk-27.0.1.1+4_adopt|
 
-On-Time 8(88%)  Late: 1(11%)
+On-Time 8(80%)  Late: 2(20%)
 
 
 </details>
